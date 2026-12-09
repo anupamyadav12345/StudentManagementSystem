@@ -19,4 +19,4 @@ An ASP.NET Core Web API project using ADO.NET and SQL Server.
 - API caching
 
 ## Project Status
-In Development.
+Completed
